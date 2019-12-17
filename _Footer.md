@@ -1,0 +1,1 @@
+Todos os diretos do curriculo reservado para Pedro Alisson
