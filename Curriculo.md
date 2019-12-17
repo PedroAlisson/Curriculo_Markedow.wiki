@@ -1,9 +1,9 @@
 # Curriculo
 
 # Dados Pessoais
+![Imagem1](https://user-images.githubusercontent.com/30842155/71019109-8b480880-20d8-11ea-8701-d95b47b77144.png)
 
-
-<ul>
+<ul style='text-align: center'>
 <li><b>Nome: </b>Pedro Àlisson dos Santos Silva</li>
 <li><b>Nascionalidade: </b> Brasileiro, Solteiro, 22 anos,</li>
 <li><b>Endereço: </b> Rua Melquiades da Costa Veloso, 138, Alto da alegria
